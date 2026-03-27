@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi10/go-toolset:latest as addon
+FROM registry.access.redhat.com/ubi9/go-toolset:latest as addon
 ENV GOPATH=$APP_ROOT
 COPY --chown=1001:0 . .
 RUN make cmd
